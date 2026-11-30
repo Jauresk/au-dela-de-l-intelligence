@@ -49,3 +49,18 @@ Le plan réunit l'intention de mars 2025 — construire des solutions réelles a
 - Grille d'autoévaluation de la maturité de production avec l'IA.
 
 Les chapitres 13–15 et la conclusion seront complétés après observation de la livraison. Aucune réussite future ne doit être écrite comme acquise.
+
+## Extension de la Partie I — propositions du 30 novembre 2026
+
+À intégrer après les trois chapitres initiaux, avec numérotation provisoire indépendante de celle des Parties II à IV. Le volume cible sera réévalué après stabilisation des textes.
+
+| Dossier | Sujet | Statut |
+|---|---|---|
+| [I-04](partie-01-comprendre/04-productivite-creativite.md) | Productivité, créativité, mémoire et origine de l'hypothèse | Brouillon consolidé |
+| [I-05](partie-01-comprendre/05-origine-du-savoir.md) | Perception, intuition, mémoire, peur et volonté | Brouillon consolidé |
+| [I-06](partie-01-comprendre/06-superintelligence-humaine.md) | Superintelligence humaine et changement de paradigme | Brouillon consolidé |
+| [I-07](partie-01-comprendre/07-changement-de-paradigme.md) | Vérité, unicité, harmonie et évolution | Brouillon consolidé |
+| [I-08](partie-01-comprendre/08-paradoxe-de-la-productivite.md) | Valeur réelle, apprentissage, agents et responsabilité | Brouillon consolidé |
+| [I-09](partie-01-comprendre/09-savoir-naturel-non-maitrise.md) | Savoir naturel non maîtrisé et compréhension du vivant | Nouveau brouillon |
+
+Références : [dossier documentaire](../sources/productivite-creativite-savoir.md). Les trois chapitres initiaux restent à rédiger selon le plan V0.1 ; les Parties II à IV et les études de cas existantes ne sont pas modifiées. Voir aussi [journal éditorial](../archives-editoriales/2026-11-30/README.md).
