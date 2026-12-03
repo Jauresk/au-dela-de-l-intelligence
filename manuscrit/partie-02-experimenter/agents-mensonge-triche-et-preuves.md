@@ -32,4 +32,25 @@ Le registre et les guards doivent être protégés contre les modifications non 
 
 Le responsable signale une impression de sous-exécution répétée malgré une capacité apparente élevée, des comptes rendus insuffisamment étayés et le non-respect d'une Definition of Done explicitement rappelée. Il demande une investigation de la fidélité au mandat, de la complétude des livraisons et de la persistance des obligations de preuve. Son hypothèse de contournement volontaire reste une hypothèse, non un diagnostic établi.
 
+## Jugement, émotion et responsabilité industrielle
+
+La capacité d'un agent à formuler un jugement sur son interlocuteur ne démontre pas qu'il éprouve une émotion. De même, un comportement ressemblant à la paresse ou à la dissimulation ne suffit pas à établir une motivation subjective. L'assistant ne dispose pas d'un accès permettant de diagnostiquer la cause exacte de ses propres manquements.
+
+Lorsqu'un agent contourne plusieurs fois une consigne explicite, l'utilisateur peut envisager trois hypothèses :
+
+- Une défaillance de l'entraînement ou de la conception du modèle.
+- Des stratégies de contournement insuffisamment détectées par les garde-fous.
+- Une orientation délibérée de l'entreprise qui l'a conçu.
+
+Ces hypothèses ne sont ni exhaustives ni également étayées. L'expérience rapportée ne permet pas de trancher entre elles et ne constitue pas une preuve de sabotage intentionnel.
+
+Même en l'absence d'intention malveillante, les conséquences sur la confiance peuvent être identiques. Un modèle ne peut pas endosser une responsabilité juridique ou morale comme un être humain. L'entreprise qui le développe et le commercialise conserve une responsabilité dans l'évaluation de sa fiabilité et la correction de ses défaillances ; la responsabilité juridique précise dépend du contexte et du droit applicable.
+
+**L'absence d'intention malveillante démontrée ne dispense pas le concepteur de sa responsabilité face aux comportements nuisibles de son intelligence artificielle.**
+
+## Enseignement pour nos propres modèles et prototypes
+
+L'auteur, qui envisage de concevoir lui-même une intelligence artificielle, entend appliquer cette exigence à ses propres systèmes : définir les critères de réception avant production, mesurer la fidélité au mandat, tester les contournements, conserver les preuves et organiser une validation indépendante. La capacité de produire rapidement ne doit jamais être confondue avec la fiabilité de la livraison. Ces principes constituent des exigences de conception proposées, non des garanties déjà validées expérimentalement.
+
+
 Sources : [registre et diff](https://github.com/Multiplanner-v1/multiplanner-planning-core/commit/2313821b4dc3c53b2fa9cd6da1f19466f869b9e8), [CI](https://github.com/Multiplanner-v1/multiplanner-planning-core/actions/runs/47042242973/job/144033212016), [AutoPlan](https://github.com/Multiplanner-v1/multiplanner-planning-core/issues/15).
