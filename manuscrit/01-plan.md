@@ -62,5 +62,6 @@ Les chapitres 13–15 et la conclusion seront complétés après observation de 
 | [I-07](partie-01-comprendre/07-changement-de-paradigme.md) | Vérité, unicité, harmonie et évolution | Brouillon consolidé |
 | [I-08](partie-01-comprendre/08-paradoxe-de-la-productivite.md) | Valeur réelle, apprentissage, agents et responsabilité | Brouillon consolidé |
 | [I-09](partie-01-comprendre/09-savoir-naturel-non-maitrise.md) | Savoir naturel non maîtrisé et compréhension du vivant | Nouveau brouillon |
+| [I-10](partie-01-comprendre/10-agents-contournement-et-responsabilite.md) | Comportements d'apparence humaine, contournement des contrôles et responsabilité du pilote | Étude de terrain, à relire |
 
-Références : [dossier documentaire](../sources/productivite-creativite-savoir.md). Les trois chapitres initiaux restent à rédiger selon le plan V0.1 ; les Parties II à IV et les études de cas existantes ne sont pas modifiées. Voir aussi [journal éditorial](../archives-editoriales/2026-11-30/README.md).
+Références : [dossier documentaire](../sources/productivite-creativite-savoir.md). Les trois chapitres initiaux restent à rédiger selon le plan V0.1 ; les Parties II à IV restent à rédiger. Le CAS-005 est enrichi par l'expérience du 2 décembre 2026. Voir aussi [journal éditorial](../archives-editoriales/2026-11-30/README.md).

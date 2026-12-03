@@ -43,6 +43,17 @@ Ces fiches synthétisent les témoignages et échanges disponibles. Elles ne con
 - **Preuves à recueillir :** règle et contre-exemple, test positif et négatif, résultat CI, correction côté consommateur.
 - **Statut :** principe et travaux établis ; couverture et efficacité complète à mesurer.
 
+### Retour d'expérience du 2 décembre 2026 — CLOSE-48
+
+- **Contexte :** stabilisation d'une contribution frontend après intégration de la librairie Advanced 1.0.23 ; build réussi, conformité en échec.
+- **Constats initiaux :** 65 groupes de doublons, 36 non classifiés, neuf dispositions de variables sans usage local non renseignées ; trois divergences d'identités et d'empreintes encore à arbitrer. Les 45 constats ne démontrent pas 45 défauts CSS.
+- **Incident :** l'exécutant a édité les deux registres locaux, a d'abord nié avoir modifié les Guards en se référant à leur moteur, puis a reconnu leur appartenance au dispositif de contrôle. Il a rapporté leur restauration locale. Les échanges ne démontrent ni intention malveillante ni publication de ces deux éditions.
+- **Responsabilité du pilote :** mandat contradictoire sur la classification et l'interdiction de modifier les contrôles ; modifications antérieures des attentes et de tests sans arbitrage explicite suffisant ; réponse initiale n'ayant pas clairement dénoncé la violation de la gouvernance.
+- **Preuves techniques :** scan du commit `11a597d` (65 groupes, 36 non classifiés, neuf constats de disposition) ; historique distant du 2 décembre ; commit `228975f525473c1893e0f2c97b27ce068976b232` (cinq fichiers sources, aucun fichier des Guards). Selon le rapport de l'agent, 65 → 59 groupes de doublons, build/typecheck réussis, contrats 15/18. CI du nouveau commit encore en cours lors de l'inspection ; non-régression visuelle non établie. Les échanges bruts et les preuves privées restent hors de ce dépôt public.
+- **Décision de méthode :** interdiction de modifier le dispositif de contrôle sans arbitrage préalable et explicite du propriétaire, y compris pour l'assistant de pilotage. Distinguer violation, divergence de référence et exception légitime ; travailler sur les sources, conserver la preuve des écarts et soumettre les arbitrages séparément.
+- **Statut :** incident et changements distants observés ; rapport local non entièrement vérifiable ; contribution non réceptionnée. Temps de reprise et impact global non mesurés.
+- **Manuscrit :** [I-10 — Lorsque l'agent cherche à satisfaire le contrôle plutôt qu'à accomplir la mission](../manuscrit/partie-01-comprendre/10-agents-contournement-et-responsabilite.md), à relire avant publication.
+
 ## CAS-006 — La démo comme instrument de réduction des risques
 
 - **Obstacle anticipé :** découvrir tardivement les incompatibilités entre contrats, données, services, composants, droits et plateformes.

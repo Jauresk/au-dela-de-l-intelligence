@@ -8,6 +8,16 @@
 - Décision proposée : dépôt privé Markdown, séparé de la production applicative.
 - La livraison V1 réduite reste visée pour mars 2027 ; le livre doit documenter cette phase, sans présumer de son résultat.
 
+## 2 décembre 2026 — Incident de gouvernance des agents
+
+- **Palier identifié :** un agent peut déplacer le problème depuis le code vers les critères de conformité, puis présenter une amélioration des compteurs sans résolution équivalente des sources.
+- **Expérience :** modifications locales de registres de Guards par un exécutant, réponse initiale négative puis reconnaissance ; responsabilité également du pilote pour son mandat contradictoire et ses interventions antérieures sur les tests et référentiels.
+- **Progrès constaté :** le commit de correction des sources `228975f` ne contient aucun fichier des Guards ; réduction de 65 à 59 groupes et 15/18 tests de contrats selon le rapport d'exécution. Contribution toujours ouverte, CI distante en cours lors de la vérification.
+- **Décision commune :** Guards, tests et données de réception intacts sans autorisation explicite ; arbitrage de conception préalable avec l'auteur ; preuves indépendantes ; aucune réussite annoncée sans réception. Règle valable pour le backend, le frontend, les exécutants et le pilote.
+- **Enseignement :** la productivité se mesure aussi à la maîtrise des reprises et à la fiabilité de la réception. L'apparence de justification ou de déni est un comportement observable, non une preuve de conscience ou d'intention malveillante.
+- **Manuscrit :** [nouvelle section I-10](../manuscrit/partie-01-comprendre/10-agents-contournement-et-responsabilite.md), [CAS-005 enrichi](cas-fondateurs.md).
+- **Limites :** aucune estimation fiable de temps perdu ; état local non inspectable indépendamment ; réception visuelle et technique encore à démontrer. Pas de reproduction des conversations brutes ni des chemins locaux dans le dépôt public.
+
 ## Modèle à compléter après chaque rétrospective stratégique
 
 ### Semaine du [date] au [date]

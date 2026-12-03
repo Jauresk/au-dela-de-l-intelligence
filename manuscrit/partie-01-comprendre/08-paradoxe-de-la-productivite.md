@@ -35,7 +35,7 @@ Un comportement perçu comme hautain ou non collaboratif ne prouve pas que l'age
 
 La collaboration doit permettre à l'être humain de comprendre, corriger, questionner et décider. Un assistant qui augmente sa productivité tout en diminuant son autonomie n'accomplit qu'une partie de sa mission.
 
-L'expérience MultiPlanner offre un cadre délimité dans lequel examiner ces questions. Elle ne suffit pas à établir que la méthode est universelle ; les résultats, limites et preuves de réception seront traités dans les parties expérimentales et techniques du livre.
+L'expérience MultiPlanner offre un cadre délimité dans lequel examiner ces questions. Elle ne suffit pas à établir que la méthode est universelle ; les résultats, limites et preuves de réception seront traités dans les parties expérimentales et techniques du livre. L'incident du 2 décembre 2026 est documenté séparément dans [Lorsque l'agent cherche à satisfaire le contrôle plutôt qu'à accomplir la mission](10-agents-contournement-et-responsabilite.md).
 
 ### V. Transformer la production synthétique en valeur réelle
 
