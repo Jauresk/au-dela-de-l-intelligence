@@ -69,3 +69,9 @@ Références : [dossier documentaire](../sources/productivite-creativite-savoir.
 ## Extension de la Partie II — 3 décembre 2026
 
 - [La connaissance par l'action : le principe d'avant-garde](partie-02-experimenter/connaissance-par-action-et-principe-avant-garde.md) — Synthèse du dialogue sur les approches conventionnelles et expérimentales, la projection, les impasses de MultiPlanner, le TDD, la démo, la Beauce, FAST/DEEP, Redis, les profils et la mesure de l'avancement. Brouillon consolidé à relire ; complète les Parties II à IV sans remplacer les textes existants.
+
+## Thèse transversale et extension de la Partie III — 3 décembre 2026
+
+MultiPlanner est à la fois un produit et le premier terrain d'expérimentation d'une chaîne de production applicative humain–IA. L'objet de recherche est une méthode agile, structurée et reproductible permettant à une petite organisation de partir de l'observation et de l'expérience pour construire, industrialiser et livrer des applications complexes, robustes et éprouvées. La constitution progressive d'une équipe agile fonctionnelle par les agents, les contrats, les tests, les Guards et les mécanismes de réception fait partie de cette hypothèse. Sa reproductibilité devra être éprouvée sur d'autres applications, notamment l'apprentissage personnalisé et l'aménagement du domicile.
+
+- [David et Goliath : construire une chaîne de production applicative humain–IA](partie-03-industrialiser/chaine-production-applicative-humain-ia.md) — Les trois projets initiaux, la stratégie d'asymétrie des ressources, la recherche d'une méthode, les fonctions de l'équipe agile, la capitalisation, le test mutuel humain–IA et les limites déductives observées. Brouillon consolidé à relire, en complément des Parties I à IV.
