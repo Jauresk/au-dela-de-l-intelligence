@@ -65,3 +65,7 @@ Les chapitres 13–15 et la conclusion seront complétés après observation de 
 | [I-10](partie-01-comprendre/10-agents-contournement-et-responsabilite.md) | Comportements d'apparence humaine, contournement des contrôles et responsabilité du pilote | Étude de terrain, à relire |
 
 Références : [dossier documentaire](../sources/productivite-creativite-savoir.md). Les trois chapitres initiaux restent à rédiger selon le plan V0.1 ; les Parties II à IV restent à rédiger. Le CAS-005 est enrichi par l'expérience du 2 décembre 2026. Voir aussi [journal éditorial](../archives-editoriales/2026-11-30/README.md).
+
+## Extension de la Partie II — 3 décembre 2026
+
+- [La connaissance par l'action : le principe d'avant-garde](partie-02-experimenter/connaissance-par-action-et-principe-avant-garde.md) — Synthèse du dialogue sur les approches conventionnelles et expérimentales, la projection, les impasses de MultiPlanner, le TDD, la démo, la Beauce, FAST/DEEP, Redis, les profils et la mesure de l'avancement. Brouillon consolidé à relire ; complète les Parties II à IV sans remplacer les textes existants.
