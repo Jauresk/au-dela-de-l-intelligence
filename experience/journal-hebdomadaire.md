@@ -31,3 +31,14 @@
 - Éléments du manuscrit à enrichir :
 - Sources à archiver et autorisations de publication :
 - Hypothèses restant à vérifier :
+
+
+## 12 décembre 2026 — Rapport de bord, dette technique et reproductibilité
+
+- **Palier identifié :** les Guards, tests et bibliothèques déjà construits ne suffisent pas à démontrer la maîtrise de la chaîne assemblée. La protection doit être éprouvée dans le consommateur et sur la révision réellement utilisée.
+- **Constats :** décalage entre migrations et code, raccourci du modèle partenaire et du tampon Catalogue, contrôleurs et annotations insuffisamment contrôlés, persistance et repositories à éprouver, versions et preuves de réception non uniformes. Le pilote rapporte aussi dispersion des checkouts et branches, travaux locaux non récupérés, mandats sans contexte suffisant, hésitations et solutions disproportionnées.
+- **Décision :** séparer démonstration et homologation ; poursuivre la réception de Planning Core et Communications en parallèle ; résorber la dette progressivement par petits lots, sans contourner sécurité, intégrité ou contrôle des dépenses.
+- **Réalisation :** registre de 24 familles de dette, ticket maître et 27 tickets locaux ; extension de l'inspection statique à 14 projets périphériques, résultats inscrits dans leurs tickets. Ce décompte ne représente pas des défauts indépendants reproduits ni des corrections achevées.
+- **Enseignement :** une méthode reproductible exige une mémoire versionnée, des mandats fermés, une autorité indépendante sur les Guards, des preuves de consommation et des contre-épreuves. La grille de réception doit être adaptée à la responsabilité du projet.
+- **Manuscrit :** [REX-2026-12-12 — La maîtrise de la chaîne de production](../manuscrit/partie-03-industrialiser/retour-experience-2026-12-12-gouverner-chaine-production.md).
+- **Limites :** aucune exécution locale dans l'audit ciblé ; pas de certification globale, pas de mesure comparative du temps ou des gains, pas de preuve d'intention des agents. Sources opérationnelles détaillées conservées dans le référentiel interne.
