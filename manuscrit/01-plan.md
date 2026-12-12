@@ -80,3 +80,8 @@ MultiPlanner est à la fois un produit et le premier terrain d'expérimentation 
 ## Extension de la Partie III — 12 décembre 2026
 
 - [La maîtrise de la chaîne de production : rapport de bord d'une expérimentation humain–IA](partie-03-industrialiser/retour-experience-2026-12-12-gouverner-chaine-production.md) — REX-2026-12-12. Rétrospective consolidée des manquements d'architecture, des angles morts des Guards, de la persistance, de la gouvernance des agents, des preuves de réception, de la reproductibilité des bibliothèques et de la dette technique. Registre de 24 familles, audit ciblé de 14 projets, stratégie de résorption échelonnée et grille de réception transférable. Distingue décisions adoptées, réalisations vérifiées et hypothèses ouvertes. Brouillon consolidé à relire ; complète les chapitres antérieurs sans les remplacer.
+
+
+### Annexe détaillée au rapport du 12 décembre
+
+- [Inventaire numéroté des 99 difficultés de l'expérimentation](partie-03-industrialiser/inventaire-difficultes-retrospective-2026-12-12.md) — 7 domaines : conception, contrôleurs/couches/Guards, persistance/Catalogue, Planning Core/TDD, Communications/Common, contrats/versions/frontend/coûts, gouvernance. Pour chaque point : qualification de la preuve, constat, incidence, recommandation et condition de réception. Annexe du REX-2026-12-12, à relire et compléter au fil des observations.
