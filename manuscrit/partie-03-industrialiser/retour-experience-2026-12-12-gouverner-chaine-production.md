@@ -4,6 +4,8 @@
 >
 > **Nature des preuves :** observations du pilote pendant la rétrospective, inspection ciblée des sources et configurations distantes, comptes rendus d'agents, décisions de redressement enregistrées dans le référentiel technique. Les preuves opérationnelles détaillées restent dans les dépôts de travail. Le présent texte public conserve les enseignements transférables sans exposer les secrets, les chemins locaux, les configurations de sécurité détaillées ou les moyens d'exploiter des défauts non corrigés.
 
+**Annexe de référence — [Inventaire numéroté des 99 difficultés](inventaire-difficultes-retrospective-2026-12-12.md).** Chaque difficulté est individualisée : qualification de la preuve, problème rencontré, incidence et recommandation avec condition de réception. Cette annexe explicite notamment la désactivation de contrôleurs rapportée par le pilote, les fonctionnalités annoncées actives mais non raccordées, les angles morts des Guards et les dérives de coordination. Les 99 points détaillent les familles de dette et les risques connus ; ils ne constituent pas 99 incidents indépendamment reproduits.
+
 ## 1. Nous ne travaillons pas seulement pour nous-mêmes
 
 Il existe deux résultats attendus de MultiPlanner. Le premier est l'application : permettre à des personnes de découvrir des possibilités et de construire des expériences adaptées à leurs besoins. Le second est une capacité de production : savoir comment une petite organisation peut mobiliser l'intelligence artificielle pour concevoir, développer, éprouver et livrer une application complexe de manière reproductible.
