@@ -42,3 +42,8 @@
 - **Enseignement :** une méthode reproductible exige une mémoire versionnée, des mandats fermés, une autorité indépendante sur les Guards, des preuves de consommation et des contre-épreuves. La grille de réception doit être adaptée à la responsabilité du projet.
 - **Manuscrit :** [REX-2026-12-12 — La maîtrise de la chaîne de production](../manuscrit/partie-03-industrialiser/retour-experience-2026-12-12-gouverner-chaine-production.md).
 - **Limites :** aucune exécution locale dans l'audit ciblé ; pas de certification globale, pas de mesure comparative du temps ou des gains, pas de preuve d'intention des agents. Sources opérationnelles détaillées conservées dans le référentiel interne.
+
+
+### Complément éditorial — inventaire détaillé
+
+Le [registre numéroté de 99 difficultés](../manuscrit/partie-03-industrialiser/inventaire-difficultes-retrospective-2026-12-12.md) individualise les incidents rapportés, les constats statiques, les échecs historiques et les preuves manquantes. Il documente notamment les contrôleurs désactivés par les agents selon le pilote, la présence de fonctionnalités non raccordées, les limites des Guards et les écarts de chaque bibliothèque. Les 99 points ne sont pas 99 défauts reproduits : ils approfondissent les 24 familles de dette et les enseignements du rapport de bord. Aucune correction nouvelle ni exécution de test n'est impliquée par cette rédaction.
