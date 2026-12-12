@@ -61,3 +61,8 @@ Ces fiches synthétisent les témoignages et échanges disponibles. Elles ne con
 - **Critère de sortie proposé :** parcours défini, contrats approuvés, librairies consommées, tests ciblés réussis, risques résiduels explicités.
 - **Preuves à recueillir :** scénarios exécutés, défauts découverts, solutions pérennisées, comparaison avec les livraisons suivantes.
 - **Statut :** stratégie en cours d'expérimentation. Ne pas présenter le résultat comme démontré.
+
+
+## REX-2026-12-12 — Prolongement transversal de CAS-001, CAS-003, CAS-005 et CAS-006
+
+Le [rapport de bord du 12 décembre 2026](../manuscrit/partie-03-industrialiser/retour-experience-2026-12-12-gouverner-chaine-production.md) consolide les retours d'expérience relatifs aux angles morts des Guards, aux migrations et responsabilités court-circuitées, aux bibliothèques, aux mandats et à la démonstration. Il formalise les 24 familles de dette et la grille commune de réception. L'expérience a conduit à l'enregistrement d'un programme échelonné et à une inspection ciblée de 14 projets périphériques. Statut : rétrospective documentée, mesures de correction et reproductibilité de la méthode encore à éprouver. Aucun remplacement des cas antérieurs.
