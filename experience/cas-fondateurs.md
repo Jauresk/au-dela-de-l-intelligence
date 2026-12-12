@@ -66,3 +66,8 @@ Ces fiches synthétisent les témoignages et échanges disponibles. Elles ne con
 ## REX-2026-12-12 — Prolongement transversal de CAS-001, CAS-003, CAS-005 et CAS-006
 
 Le [rapport de bord du 12 décembre 2026](../manuscrit/partie-03-industrialiser/retour-experience-2026-12-12-gouverner-chaine-production.md) consolide les retours d'expérience relatifs aux angles morts des Guards, aux migrations et responsabilités court-circuitées, aux bibliothèques, aux mandats et à la démonstration. Il formalise les 24 familles de dette et la grille commune de réception. L'expérience a conduit à l'enregistrement d'un programme échelonné et à une inspection ciblée de 14 projets périphériques. Statut : rétrospective documentée, mesures de correction et reproductibilité de la méthode encore à éprouver. Aucun remplacement des cas antérieurs.
+
+
+### Annexe du REX-2026-12-12
+
+[Inventaire numéroté des 99 difficultés](../manuscrit/partie-03-industrialiser/inventaire-difficultes-retrospective-2026-12-12.md) : développement détaillé point par point des problèmes rencontrés, risques et preuves manquantes ; incidents rapportés séparés des constats techniques et des recommandations.
