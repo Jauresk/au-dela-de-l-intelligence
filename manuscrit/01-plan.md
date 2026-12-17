@@ -85,3 +85,8 @@ MultiPlanner est à la fois un produit et le premier terrain d'expérimentation 
 ### Annexe détaillée au rapport du 12 décembre
 
 - [Inventaire numéroté des 99 difficultés de l'expérimentation](partie-03-industrialiser/inventaire-difficultes-retrospective-2026-12-12.md) — 7 domaines : conception, contrôleurs/couches/Guards, persistance/Catalogue, Planning Core/TDD, Communications/Common, contrats/versions/frontend/coûts, gouvernance. Pour chaque point : qualification de la preuve, constat, incidence, recommandation et condition de réception. Annexe du REX-2026-12-12, à relire et compléter au fil des observations.
+
+
+## Extension de la Partie III — 16 décembre 2026
+
+- [Savoir reculer : l'intelligence de la décision réversible](partie-03-industrialiser/retour-experience-2026-12-16-savoir-reculer.md) — REX-2026-12-16. Étude du Catalogue sur la distinction entre valeur métier, valeur technique et valeur architecturale, la proportionnalité de l'architecture hexagonale et les trois stratégies de refactoring, dont l'extraction par destination fonctionnelle. Prolonge le rapport du 12 décembre et prépare l'arbitrage économique de la Partie IV. Observations rapportées, estimations et réception restante distinguées ; brouillon à relire, sans remplacement des textes antérieurs.

@@ -71,3 +71,15 @@ Le [rapport de bord du 12 décembre 2026](../manuscrit/partie-03-industrialiser/
 ### Annexe du REX-2026-12-12
 
 [Inventaire numéroté des 99 difficultés](../manuscrit/partie-03-industrialiser/inventaire-difficultes-retrospective-2026-12-12.md) : développement détaillé point par point des problèmes rencontrés, risques et preuves manquantes ; incidents rapportés séparés des constats techniques et des recommandations.
+
+
+## REX-2026-12-16 — Savoir reculer : valeur métier, architecture et réversibilité
+
+- **Contexte :** refactoring du Catalogue de MultiPlanner, dans une architecture modulaire ; distinguer le service métier des contraintes structurelles nécessaires à sa réalisation.
+- **Hypothèse initiale :** l'architecture hexagonale devait protéger le métier et faciliter l'évolution des dépendances et consommateurs.
+- **Limite rapportée :** près de deux semaines de chantier sans réception complète ; effort architectural estimé à environ 70 %, sans mesure instrumentée. L'isolation progressive était estimée à quatre jours, non exécutés à titre comparatif.
+- **Alternatives et décision :** isolation, séparation des couches, extraction directe des capacités vers les destinations fonctionnelles ; troisième approche retenue pour éviter une transformation intermédiaire, sans réécrire le métier.
+- **Preuves à recueillir :** révisions source/candidate, manifeste, diff, tests, démarrage, persistance, contrats, Guards inchangés et réception intégrée ; mesures d'effort et de délai avec méthode explicite.
+- **Principe transférable :** la réversibilité d'une décision architecturale protège la valeur métier ; proportionner les abstractions et conserver les acquis. L'adoption d'un pattern dépend des risques et des besoins concrets, non de sa seule sophistication.
+- **Statut :** retour narratif et décision rapportée ; candidat évoqué, équivalence, réception et gains non démontrés dans cette étude.
+- **Manuscrit :** [Savoir reculer : l'intelligence de la décision réversible](../manuscrit/partie-03-industrialiser/retour-experience-2026-12-16-savoir-reculer.md), Partie III, à relire avant publication définitive.
